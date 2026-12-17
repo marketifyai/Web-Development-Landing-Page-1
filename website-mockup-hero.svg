@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" fill="none" role="img" aria-labelledby="hero-ui-title">
+  <title id="hero-ui-title">Responsive business website interface mockup designed by Marketify AI</title>
+  <defs>
+    <linearGradient id="bgGlow" x1="0" y1="0" x2="720" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19231C"/>
+      <stop offset="100%" stop-color="#121212"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11E44F"/>
+      <stop offset="100%" stop-color="#8AFFAC"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="460" rx="24" fill="url(#bgGlow)" stroke="#313131" stroke-width="1.5"/>
+  <!-- Browser window -->
+  <rect x="24" y="24" width="520" height="388" rx="18" fill="#161616" stroke="#313131" stroke-width="1.5"/>
+  <rect x="24" y="24" width="520" height="40" rx="18" fill="#1D1D1D"/>
+  <rect x="24" y="48" width="520" height="16" fill="#1D1D1D"/>
+  <circle cx="48" cy="44" r="5.5" fill="#3A3A3A"/>
+  <circle cx="67" cy="44" r="5.5" fill="#3A3A3A"/>
+  <circle cx="86" cy="44" r="5.5" fill="#11E44F"/>
+  <rect x="130" y="34" width="280" height="20" rx="10" fill="#121212" stroke="#313131"/>
+  <text x="270" y="48" text-anchor="middle" fill="#AEAEAE" font-family="sans-serif" font-size="10">yourbusiness.in</text>
+  <!-- Desktop content skeleton -->
+  <rect x="48" y="84" width="96" height="14" rx="7" fill="#11E44F" fill-opacity="0.22"/>
+  <rect x="56" y="88" width="80" height="6" rx="3" fill="#11E44F"/>
+  <rect x="48" y="114" width="260" height="18" rx="6" fill="#FCFCFC"/>
+  <rect x="48" y="140" width="220" height="14" rx="5" fill="#DAFAE4" fill-opacity="0.6"/>
+  <rect x="48" y="164" width="250" height="8" rx="4" fill="#AEAEAE" fill-opacity="0.4"/>
+  <rect x="48" y="179" width="210" height="8" rx="4" fill="#AEAEAE" fill-opacity="0.4"/>
+  <rect x="48" y="206" width="128" height="34" rx="17" fill="url(#greenGrad)"/>
+  <text x="112" y="227" text-anchor="middle" fill="#121212" font-family="sans-serif" font-size="11" font-weight="700">Get Quote</text>
+  <rect x="188" y="206" width="110" height="34" rx="17" fill="#121212" stroke="#313131"/>
+  <rect x="210" y="219" width="66" height="8" rx="4" fill="#DAFAE4" fill-opacity="0.65"/>
+  <!-- Right panel inside desktop -->
+  <rect x="334" y="84" width="186" height="156" rx="16" fill="#1E2821" stroke="#2D4A36"/>
+  <rect x="352" y="102" width="150" height="72" rx="10" fill="#121212" stroke="#313131"/>
+  <path d="M366 156 L396 132 L426 144 L462 114 L486 126" stroke="#11E44F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="462" cy="114" r="4.5" fill="#8AFFAC"/>
+  <rect x="352" y="188" width="90" height="10" rx="5" fill="#FCFCFC" fill-opacity="0.85"/>
+  <rect x="352" y="206" width="140" height="8" rx="4" fill="#11E44F" fill-opacity="0.5"/>
+  <!-- 3 feature cards -->
+  <rect x="48" y="264" width="148" height="122" rx="16" fill="#1A1A1A" stroke="#313131"/>
+  <circle cx="76" cy="292" r="14" fill="#11E44F" fill-opacity="0.18"/>
+  <rect x="69" y="285" width="14" height="14" rx="3" stroke="#11E44F" stroke-width="2"/>
+  <rect x="62" y="318" width="96" height="10" rx="5" fill="#FCFCFC"/>
+  <rect x="62" y="336" width="116" height="7" rx="3.5" fill="#AEAEAE" fill-opacity="0.5"/>
+  <rect x="62" y="350" width="92" height="7" rx="3.5" fill="#AEAEAE" fill-opacity="0.5"/>
+
+  <rect x="210" y="264" width="148" height="122" rx="16" fill="#1A1A1A" stroke="#11E44F" stroke-opacity="0.55"/>
+  <circle cx="238" cy="292" r="14" fill="#11E44F"/>
+  <path d="M233 292 L237 296 L244 288" stroke="#121212" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="224" y="318" width="102" height="10" rx="5" fill="#FCFCFC"/>
+  <rect x="224" y="336" width="116" height="7" rx="3.5" fill="#DAFAE4" fill-opacity="0.55"/>
+  <rect x="224" y="350" width="88" height="7" rx="3.5" fill="#DAFAE4" fill-opacity="0.55"/>
+
+  <rect x="372" y="264" width="148" height="122" rx="16" fill="#1A1A1A" stroke="#313131"/>
+  <circle cx="400" cy="292" r="14" fill="#11E44F" fill-opacity="0.18"/>
+  <circle cx="400" cy="292" r="6" stroke="#11E44F" stroke-width="2"/>
+  <rect x="386" y="318" width="98" height="10" rx="5" fill="#FCFCFC"/>
+  <rect x="386" y="336" width="116" height="7" rx="3.5" fill="#AEAEAE" fill-opacity="0.5"/>
+  <rect x="386" y="350" width="94" height="7" rx="3.5" fill="#AEAEAE" fill-opacity="0.5"/>
+
+  <!-- Mobile preview overlapping -->
+  <rect x="506" y="110" width="190" height="326" rx="26" fill="#141414" stroke="#11E44F" stroke-width="2"/>
+  <rect x="574" y="122" width="54" height="6" rx="3" fill="#313131"/>
+  <rect x="524" y="144" width="154" height="12" rx="6" fill="#11E44F" fill-opacity="0.2"/>
+  <rect x="530" y="147" width="80" height="6" rx="3" fill="#11E44F"/>
+  <rect x="524" y="168" width="144" height="14" rx="5" fill="#FCFCFC"/>
+  <rect x="524" y="190" width="120" height="10" rx="4" fill="#DAFAE4" fill-opacity="0.65"/>
+  <rect x="524" y="214" width="154" height="72" rx="14" fill="#1C241E" stroke="#2D4A36"/>
+  <rect x="538" y="230" width="126" height="10" rx="5" fill="#FCFCFC" fill-opacity="0.8"/>
+  <rect x="538" y="248" width="126" height="24" rx="12" fill="url(#greenGrad)"/>
+  <text x="601" y="264" text-anchor="middle" fill="#121212" font-family="sans-serif" font-size="10" font-weight="700">Enquire Now</text>
+  <rect x="524" y="302" width="154" height="50" rx="12" fill="#1B1B1B" stroke="#313131"/>
+  <rect x="538" y="316" width="90" height="8" rx="4" fill="#FCFCFC" fill-opacity="0.8"/>
+  <rect x="538" y="331" width="120" height="7" rx="3.5" fill="#AEAEAE" fill-opacity="0.5"/>
+  <rect x="524" y="364" width="154" height="50" rx="12" fill="#1B1B1B" stroke="#313131"/>
+  <rect x="538" y="378" width="104" height="8" rx="4" fill="#FCFCFC" fill-opacity="0.8"/>
+  <rect x="538" y="393" width="112" height="7" rx="3.5" fill="#AEAEAE" fill-opacity="0.5"/>
+</svg>

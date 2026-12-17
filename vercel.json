@@ -1,0 +1,57 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/website-development-company-in-delhi",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/website-development-company-in-delhi/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/website-development-company-in-delhi/:file([^/]+\\.(?:css|js|svg|png|html|xml|txt))",
+      "destination": "/:file"
+    },
+    {
+      "source": "/package.json",
+      "destination": "/404.html"
+    },
+    {
+      "source": "/vercel.json",
+      "destination": "/404.html"
+    },
+    {
+      "source": "/README.md",
+      "destination": "/404.html"
+    },
+    {
+      "source": "/.env.example",
+      "destination": "/404.html"
+    },
+    {
+      "source": "/.gitignore",
+      "destination": "/404.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}

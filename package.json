@@ -1,0 +1,12 @@
+{
+  "name": "marketifyai-website-development-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Google Ads landing page for Marketify AI Website Development Services in Delhi with Vercel serverless email lead delivery.",
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
